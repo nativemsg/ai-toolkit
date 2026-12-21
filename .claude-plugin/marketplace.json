@@ -1,0 +1,31 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "nativemsg",
+  "description": "Official nativeMsg plugins for AI assistants: build, test and send branded RCS messaging experiences.",
+  "owner": {
+    "name": "nativeMsg",
+    "url": "https://www.nativemsg.com"
+  },
+  "plugins": [
+    {
+      "name": "nativemsg",
+      "source": "./",
+      "description": "Build branded RCS messaging experiences with Claude, try them on your own phone, then launch your sender and message opted-in customers. Booking, ordering, lead capture, order updates and support, inside the messaging app customers already use.",
+      "author": {
+        "name": "nativeMsg",
+        "url": "https://www.nativemsg.com"
+      },
+      "homepage": "https://www.nativemsg.com/mcp",
+      "repository": "https://github.com/nativemsg/ai-toolkit",
+      "license": "LicenseRef-nativeMsg-Proprietary",
+      "keywords": [
+        "rcs",
+        "business messaging",
+        "customer experience",
+        "marketing",
+        "booking",
+        "campaigns"
+      ]
+    }
+  ]
+}

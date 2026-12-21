@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nativemsg": {
+      "type": "http",
+      "url": "https://mcp.nativemsg.com/mcp"
+    }
+  }
+}
