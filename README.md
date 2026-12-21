@@ -1,6 +1,6 @@
 # nativeMsg AI Toolkit
 
-Official nativeMsg plugins and skills for AI assistants. This repository holds the nativeMsg plugin for Claude; more assistants are coming.
+Official nativeMsg plugins and skills for AI assistants. This repository holds the nativeMsg plugins for Claude and ChatGPT. Both use the same skills (in `skills/`) and connect to the same nativeMsg server.
 
 ## nativeMsg for Claude
 
@@ -40,6 +40,10 @@ This plugin connects Claude to the nativeMsg server (`https://mcp.nativemsg.com/
 - Claude asks you to confirm before it sends any message.
 - Until your sender is launched with the mobile carriers, messages reach tester phones only. Launching depends on your nativeMsg plan and on carrier review.
 - Messages can only go to contacts who opted in.
+
+## nativeMsg for ChatGPT
+
+The same skills, packaged for ChatGPT (`plugin.json`, `mcp.json` and `assets/`). When you connect it in ChatGPT, sign in to nativeMsg when asked.
 
 ## Help
 

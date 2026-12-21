@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "nativemsg": {
+      "type": "streamable-http",
+      "url": "https://mcp.nativemsg.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://auth.nativemsg.com/realms/nativemsg/protocol/openid-connect/auth",
+            "tokenUrl": "https://auth.nativemsg.com/realms/nativemsg/protocol/openid-connect/token",
+            "registrationUrl": "https://auth.nativemsg.com/realms/nativemsg/clients-registrations/openid-connect",
+            "client": { "mode": "dcr" },
+            "baseScopes": ["nativemsg.read", "nativemsg.write", "offline_access"]
+          }
+        }
+      }
+    }
+  }
+}
