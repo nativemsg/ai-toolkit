@@ -24,7 +24,5 @@
     "lead capture",
     "order updates",
     "customer support"
-  ],
-  "repository": "https://github.com/nativemsg/ai-toolkit",
-  "mcpServers": "./.mcp.json"
+  ]
 }
