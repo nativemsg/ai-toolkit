@@ -1,6 +1,6 @@
 ---
 name: stay-compliant
-description: Messaging compliance basics for nativeMsg: consent and opt-in, STOP, START and HELP, opt-out handling, sending hours, and content the mobile carriers reject. Use before any send, campaign or launch, and whenever the user asks about opt-in, consent, unsubscribes, or what they're allowed to send.
+description: "Messaging compliance basics for nativeMsg: consent and opt-in, STOP, START and HELP, opt-out handling, sending hours, and content the mobile carriers reject. Use before any send, campaign or launch, and whenever the user asks about opt-in, consent, unsubscribes, or what they're allowed to send."
 ---
 
 # Stay compliant

@@ -1,6 +1,6 @@
 ---
 name: troubleshooting
-description: Diagnose and fix nativeMsg problems: experiences that fail validation or go silent, tester phones that don't receive messages, senders stuck pending, refused actions, sends that reach nobody, and sign-in or permission errors. Use when something didn't work as expected.
+description: "Diagnose and fix nativeMsg problems: experiences that fail validation or go silent, tester phones that don't receive messages, senders stuck pending, refused actions, sends that reach nobody, and sign-in or permission errors. Use when something didn't work as expected."
 ---
 
 # Troubleshooting
