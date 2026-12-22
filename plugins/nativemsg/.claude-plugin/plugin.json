@@ -1,5 +1,6 @@
 {
   "name": "nativemsg",
+  "displayName": "nativeMsg",
   "version": "1.0.0",
   "description": "Build branded RCS messaging experiences with Claude, try them on your own phone, then launch your sender and message opted-in customers. Booking, ordering, lead capture, order updates and support, inside the messaging app customers already use.",
   "author": {
