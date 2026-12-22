@@ -8,6 +8,7 @@
     "url": "https://www.nativemsg.com"
   },
   "homepage": "https://www.nativemsg.com/mcp",
+  "supportUrl": "https://playbook.nativemsg.com",
   "privacyPolicyUrl": "https://www.nativemsg.com/privacy-policy",
   "icon": ".claude-plugin/icon.png",
   "license": "LicenseRef-nativeMsg-Proprietary",
