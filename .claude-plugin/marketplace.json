@@ -20,11 +20,15 @@
       "license": "LicenseRef-nativeMsg-Proprietary",
       "keywords": [
         "rcs",
-        "business messaging",
-        "customer experience",
-        "marketing",
+        "rcs business messaging",
+        "sms",
+        "text messaging",
+        "customer messaging",
+        "marketing campaigns",
         "booking",
-        "campaigns"
+        "lead capture",
+        "order updates",
+        "customer support"
       ]
     }
   ]

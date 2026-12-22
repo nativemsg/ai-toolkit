@@ -10,12 +10,15 @@
   "homepage": "https://www.nativemsg.com/mcp",
   "keywords": [
     "rcs",
-    "business messaging",
+    "rcs business messaging",
     "sms",
-    "customer experience",
-    "marketing",
+    "text messaging",
+    "customer messaging",
+    "marketing campaigns",
     "booking",
-    "campaigns"
+    "lead capture",
+    "order updates",
+    "customer support"
   ],
   "extensions": {
     "com.openai": {
