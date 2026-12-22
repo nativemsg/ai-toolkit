@@ -10,6 +10,7 @@
   "homepage": "https://www.nativemsg.com/mcp",
   "supportUrl": "https://playbook.nativemsg.com",
   "privacyPolicyUrl": "https://www.nativemsg.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.nativemsg.com/terms-of-use",
   "icon": ".claude-plugin/icon.png",
   "license": "LicenseRef-nativeMsg-Proprietary",
   "keywords": [
